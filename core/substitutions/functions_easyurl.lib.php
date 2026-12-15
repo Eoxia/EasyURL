@@ -39,11 +39,12 @@ function easyurl_completesubstitutionarray(&$substitutionarray, $langs, $object)
             case 'propal' :
             case 'contrat' :
             case 'fichinter' :
-                $substitutionarray['__EASY_URL_SIGNATURE_LINK__'] = $object->array_options['options_easy_url_signature_link'];
+                // Empty value when the object has no link yet, instead of the key left in the text
+                $substitutionarray['__EASY_URL_SIGNATURE_LINK__'] = $object->array_options['options_easy_url_signature_link'] ?? '';
                 break;
             case 'commande' :
             case 'facture' :
-                $substitutionarray['__EASY_URL_PAYMENT_LINK__'] = $object->array_options['options_easy_url_payment_link'];
+                $substitutionarray['__EASY_URL_PAYMENT_LINK__'] = $object->array_options['options_easy_url_payment_link'] ?? '';
                 break;
             default :
                 $substitutionarray['__EASY_URL_SIGNATURE_LINK__'] = $langs->trans('EasyUrlSignatureLink');
