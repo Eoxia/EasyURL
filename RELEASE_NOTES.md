@@ -1,19 +1,18 @@
-# [EasyURL] [23.3.5] - Styles et scripts à jour dès la mise à jour du module
+# [EasyURL] [23.4.0] - Affecter un QR code sous Dolibarr 24
 
-Description : après une mise à jour d'EasyURL ou de Saturne, le navigateur charge tout de suite les nouveaux styles et scripts, sans qu'il faille forcer le rechargement de la page (Ctrl+F5).
-
-**Cette version demande Saturne 23.13.0 ou supérieur.**
+Description : sous Dolibarr 24, le bouton « Affecter » de l'écran public d'un QR code ouvre de nouveau la fiche du lien.
 
 ## Améliorations & corrections
 
-### Styles et scripts
+### QR codes
 
-* Les styles et scripts qu'EasyURL ajoute aux pages (fiches de propositions commerciales, commandes, factures, contrats et interventions, fiches des objets qui portent un QR code) portent désormais le numéro de version du module : le navigateur ne garde plus l'ancienne version en cache après une mise à jour.
+* Sur l'écran public d'affectation d'un QR code, le bouton « Affecter » était refusé par Dolibarr 24 (protection CSRF, erreur 403). Il ouvre de nouveau la fiche du lien à affecter.
 
 ## Testez les nouveautés maintenant
 
-**Allez tester les QR codes et liens courts sur la démo : [https://demodoli.digirisk.com/](https://demodoli.digirisk.com/)**
+**Allez affecter un QR code sur la démo : [https://demodoli.digirisk.com/](https://demodoli.digirisk.com/)**
 
-## Comparaison des versions [23.3.4](https://github.com/Eoxia/EasyURL/compare/23.3.4...23.3.5) et 23.3.5
+## Comparaison des versions [23.3.5](https://github.com/Eoxia/EasyURL/compare/23.3.5...23.4.0) et 23.4.0
 
-* [#275] [Assets] fix: version the assets printed by hand through saturne_asset_full_url [`59e81802`](https://github.com/Eoxia/EasyURL/commit/59e81802)
+* [#284] [CI] add: contrôle du jeton CSRF dans l'intégration continue [`ecef59cc`](https://github.com/Eoxia/EasyURL/commit/ecef59cc)
+* [#282] [PublicShortener] fix: jeton CSRF sur le bouton d'affectation d'un QR code [`9468ffe5`](https://github.com/Eoxia/EasyURL/commit/9468ffe5)
